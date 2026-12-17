@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_repeat"
+        android:title="Повтор напоминаний"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_snooze"
+        android:title="Кнопка «Отложить»"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_test"
+        android:title="Проверить уведомление"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_battery"
+        android:title="Настройки батареи"
+        app:showAsAction="never" />
+</menu>
